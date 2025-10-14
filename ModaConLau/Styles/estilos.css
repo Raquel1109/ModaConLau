@@ -5,7 +5,7 @@ background-color: #d0bcf0;
     background-color: #ffb7cb;
 }
 .colorTres{
-background-color: #53fbdd;
+background-color: #b6f3d5;
 }
 .fuente {
   font-family: "Margarine", sans-serif;
@@ -19,4 +19,11 @@ background-color: #53fbdd;
     background-attachment: fixed;
     padding: 25%;
      
+}
+.btn.btn-primary{
+  background-color: #d0bcf0;
+}
+.btn.btn-primary:hover{
+  background-color:  #b6f3d5;
+  border-color: azure; 
 }
